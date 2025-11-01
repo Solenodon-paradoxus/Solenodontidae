@@ -1,0 +1,41 @@
+body {
+    width: 800px;
+    margin: auto;
+    background-color: #cdf2ff;
+  }
+p{
+    font-size: 14pt;
+    font-family: "Times New Roman";
+    text-align: justify;
+}
+li{
+    font-size: 14pt;
+    font-family: "Times New Roman";
+    text-align: justify;
+}
+h1{
+    font-family: "Times New Roman";
+    font-size: 30pt;
+    text-align: center;
+    color: rgb(5, 36, 82);
+}
+img {
+  display: block;
+  margin: 0 auto;
+  width: 60%;
+}
+.menu a{
+  text-decoration: none; 
+  font-size: 12pt;
+  font-weight: bold;
+  color: #555555;
+}
+.navpan{
+ padding: 10px;
+ background-color: #ffffff;
+}
+
+.content {
+ margin-top: 30px;
+ margin-bottom: 30px;
+}

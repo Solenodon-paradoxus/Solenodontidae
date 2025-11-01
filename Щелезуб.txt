@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Щелезубы</title>
+</head>
+<body>
+<h1>Щелезубы(Solenodontiae)</h1>
+<p>Семейство млекопитающих из отряда Насекомоядные. Включает 2 современных вида: кубинский щелезуб (Atopogale cubana) и гаитянский щелезуб (Solenodon paradoxus).</p>
+</body>
+</html>
